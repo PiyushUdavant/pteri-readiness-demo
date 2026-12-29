@@ -1,0 +1,8 @@
+{
+  "name": "pteri-readiness-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive demo of PTERI product readiness (static site, no dependencies)",
+  "scripts": { "start": "node serve.js" },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PTERI product readiness demo</title>
+<meta name="description" content="Click through PTERI product readiness: check a live site, connect GitHub, fix a finding with an AI assistant and prove the fix with a recheck.">
+<meta name="theme-color" content="#5540d9">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="demo">
+  <header class="head">
+    <img class="wm" src="assets/wordmark.png" alt="PTERI" width="92" height="24">
+    <nav id="chapters" aria-label="Demo chapters"></nav>
+    <div class="head-end">
+      <button class="icon-btn" id="restart" type="button" aria-label="Restart the demo" title="Restart"></button>
+      <a class="icon-btn" id="expand" href="./" target="_blank" rel="noopener" aria-label="Open the demo in a new tab" title="Open in a new tab" hidden></a>
+    </div>
+  </header>
+  <main id="stage">
+    <div class="tabs-strip"><div id="tabs"></div><span class="sample">Demo, sample data</span></div>
+    <div id="screen"></div>
+    <div id="ring" aria-hidden="true" hidden></div>
+    <section id="coach" aria-live="polite" aria-label="Guide" hidden></section>
+    <div id="cover" hidden></div>
+  </main>
+</div>
+<noscript><p style="padding:24px">This interactive demo needs JavaScript. Learn more at <a href="https://www.pteri.org">pteri.org</a>.</p></noscript>
+<script src="data.js"></script>
+<script src="screens.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>
